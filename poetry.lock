@@ -613,14 +613,14 @@ dev = ["argcomplete", "attrs (>=19.2)", "hypothesis (>=3.56)", "mock", "requests
 
 [[package]]
 name = "pytest-testinfra"
-version = "10.2.2"
+version = "11.0.0"
 description = "Test infrastructures"
 optional = false
-python-versions = ">=3.9"
+python-versions = ">=3.11"
 groups = ["dev"]
 files = [
-    {file = "pytest_testinfra-10.2.2-py3-none-any.whl", hash = "sha256:b785602b0aa868c858e4ef121a8cc0d13a81c04b74ec0364d70969540f8e7c31"},
-    {file = "pytest_testinfra-10.2.2.tar.gz", hash = "sha256:537fd5eb88da618c1f461248aa20594cf8d44512e8519b239837e83875e1e9cd"},
+    {file = "pytest_testinfra-11.0.0-py3-none-any.whl", hash = "sha256:bab1be9534e4e4799f9ba8bf05ce894ef3021f8045fb70dab27df8aaecc35a32"},
+    {file = "pytest_testinfra-11.0.0.tar.gz", hash = "sha256:715da9377f65c951bd1d47d73b12a283281ad6947b2b0a6a58fdc89eb3be959e"},
 ]
 
 [package.dependencies]
@@ -931,4 +931,4 @@ bracex = ">=2.1.1"
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.13"
-content-hash = "277d21d5375672313cd51fca4438a30ba0885b5a2c16c9795445d15c0e60c092"
+content-hash = "79a8773f11628b740773d2501d8b0ef7a7ca17859c4becac4e247234f36040a3"
